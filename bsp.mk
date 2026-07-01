@@ -6,8 +6,8 @@
 #
 ################################################################################
 # \copyright
-# Copyright 2022-2024 Cypress Semiconductor Corporation (an Infineon company) or
-# an affiliate of Cypress Semiconductor Corporation
+# Copyright (c) 2022-2026 Infineon Technologies AG
+# an affiliate of Infineon Technologies AG
 #
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -74,7 +74,7 @@ MPN_LIST:=PSC3M5FDS2LGQ1
 DEVICE:=PSC3M5FDS2LGQ1
 DEVICE_COMPONENTS:=CAT1 CAT1B PSC3
 DEVICE_LIST:=PSC3M5FDS2LGQ1
-DEVICE_TOOL_IDS:=bsp-assistant device-configurator dfuh-tool library-manager motor-suite-gui power-conversion-configurator project-creator smartio-configurator
+DEVICE_TOOL_IDS:=bsp-assistant device-configurator dfuh-tool library-manager motor-suite-gui power-conversion-configurator power-suite-gui project-creator smartio-configurator
 RECIPE_DIR:=$(SEARCH_recipe-make-cat1b)
 
 DEVICE_PSC3M5FDS2LGQ1_CORES:=CORE_NAME_CM33_0
