@@ -3,7 +3,7 @@
 ## Overview
 
 
-### PSOC™ Control C3M5 Compact Kit - This board has the PSOC™ Control C3M5 device with debugger, IPM and BLDC motor.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     the PSOC™ Control C3M5 Compact Kit is designed to demonstrate the capabilities of Infineon's PSOC™ Control C3M5     Microcontroller for motor control applications in a standalone plug and play form factor.     
+PSOC™ Control C3M5 Compact Kit - This board has the PSOC™ Control C3M5 device with debugger, IPM and BLDC motor.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     the PSOC™ Control C3M5 Compact Kit is designed to demonstrate the capabilities of Infineon's PSOC™ Control C3M5     Microcontroller for motor control applications in a standalone plug and play form factor.     
 **Note:**
 Programming this kit requires installing 
 [SEGGER J-Link software](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
@@ -61,7 +61,7 @@ Defines:
 * VDDA Voltage: 3300 mV
 * VDDD Voltage: 3300 mV
 
-See the [BSP Setttings][settings] for additional board specific configuration settings.
+See the [BSP Settings][settings] for additional board specific configuration settings.
 
 ## API Reference Manual
 
